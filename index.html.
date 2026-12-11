@@ -1009,9 +1009,8 @@ button {
         <div class="host-card">
 
             <div class="host-photo">
-                Здесь можно разместить фотографию
-                или изображение LEGO-фигурки ведущего.
-            </div>
+    <img src="images/victor-prigorsky.jpg" alt="Виктор Пригорский">
+</div>
 
             <div class="host-info">
 
